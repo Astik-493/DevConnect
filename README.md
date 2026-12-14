@@ -115,9 +115,6 @@ Verified against local PostgreSQL (`localhost:5432/devconnectc`) and the running
 6. Retrieved projects by skill (matching & non-matching), by unknown ID (`404`), and by developer ID via both `/api/v1/developers/{id}/projects` (owner) and `/api/v1/projects/developer/{developerId}` (member).
 7. Performed `PUT` and `PATCH` on the project and restarted the Spring Boot application; verified updated Developer and Project state persisted in PostgreSQL (`200 OK`).
 
-### Postman Collection
-- Import `postman/DevConnect_Lab01.postman_collection.json` into Postman to run the full request checklist.
-
 ### Notes / Incomplete Items
 - Automated unit/MockMvc test suites beyond `DevConnectApplicationTests.contextLoads()` are not included (manual/API end-to-end verification was executed against PostgreSQL).
 - Authentication, Bean Validation annotations, global `@ControllerAdvice`, and pagination are out of scope for Lab 01.
